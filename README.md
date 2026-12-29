@@ -34,3 +34,22 @@ lib/
 ├── game_model.dart        # Model data Game, GameDetail, SystemRequirements, GameScreenshot
 ├── game_detail_page.dart  # Halaman detail game (UAS)
 └── main.dart              # Halaman utama, search bar, dan navigasi (UTS & UAS)
+```
+
+## Cara Menjalankan Aplikasi
+1. Clone repositori ini:
+   ```bash
+   git clone [https://github.com/Hoult-09/uas-katalog-freetogame.git](https://github.com/Hoult-09/uas-katalog-freetogame.git)
+   ```
+2. Masuk ke direktori proyek:
+   ```bash
+   cd uas-katalog-freetogame
+   ```
+3. Unduh semua dependensi:
+   ```bash
+   flutter pub get
+   ```
+4. Pastikan perangkat atau emulator terhubung dan memiliki akses internet, lalu jalankan aplikasi:
+   ```bash
+   flutter run
+   ```
